@@ -1,103 +1,130 @@
-# 🤖 AI Interview System
+🔧 Setup in Minutes
 
-An intelligent interview platform that conducts automated job interviews using AI. The system analyzes candidate resumes, asks relevant questions, and provides detailed feedback and scoring.
+Just upload your resume, paste the job description, choose your preferences, and click Submit. The system automatically prepares a personalized mock interview for you.
 
-## ✨ Features
+🎤 Smart Interview Experience
 
-- **Resume Analysis**: Upload your PDF resume and get key highlights extracted automatically
-- **Personalized Questions**: AI generates interview questions based on your resume and the job description
-- **Voice Interaction**: Speak your answers naturally - the system will transcribe and analyze them
-- **Real-time Chat**: Chat interface showing the conversation flow
-- **Intelligent Scoring**: Get detailed feedback and scores for each answer
-- **Complete Evaluation**: Receive an overall interview score and comprehensive report
+AI welcomes you and begins with tailored questions
 
-## 🚀 How It Works
+Listen via text-to-speech
 
-### 1. Setup
-- Upload your resume (PDF format)
-- Paste the job description you're applying for
-- Select Maximum number of Questions (Optional)
-- Select AI Interviewer Voice (Optional)
-- Click "Submit" to process your information
+Record your answers directly in the chat
 
-### 2. Interview Process
-- Click "Start Interview" to begin
-- The AI will greet you and ask the first question
-- Listen to each question (text-to-speech enabled)
-- Record your answer using the audio recorder **(Make sure to use Chrome Browser Only)**
-- The system transcribes and analyzes your response
-- Receive the next question based on your previous answers
+The system analyzes your response and chooses the next question intelligently
 
-### 3. Get Results
-- Complete selected number interview questions
-- Receive detailed feedback for each answer
-- Get an overall interview score out of 10
-- Review the complete chat history and evaluation report
+📝 Deep Insights & Evaluation
 
-## 🎯 What Makes It Special
+Every response is graded with:
 
-- **Adaptive Questioning**: Each question builds on your previous answers
-- **Natural Conversation**: Feels like talking to a real interviewer
-- **Detailed Feedback**: Understand what you did well and areas for improvement
-- **Professional Interface**: Clean, easy-to-use chat-based design
-- **Complete Documentation**: Full interview transcript and scoring breakdown
+A score from 0 to 10
 
-## 📋 Requirements
-- Internet connection for AI processing
-- Microphone access for recording answers
-- PDF resume file
-- Job description text
-- LLM API key for AI processing
-    - Supported Models (LiteLLM): https://docs.litellm.ai/docs/providers (Change LLM_MODEL in .env)
-    - Free Experimental Model from MistralAI: https://mistral.ai/
-    - Note: If you're using a different model provider such as OpenAI, be sure to update the environment variable from MISTRAL_API_KEY to OPENAI_API_KEY as per the LiteLLM guidelines.
-- Speechmatics API key for speech-to-text
-    - Speechmatics Platform: https://www.speechmatics.com/
+Expert-quality feedback
 
-## 🎨 Interface
+Targeted suggestions to improve
+You also receive an overall scoring report including the entire chat transcript.
 
-The system features a modern chat interface similar to ChatGPT:
-- **AI Interviewer** messages appear on the left (questions and instructions)
-- **Your responses** appear on the right (transcribed from audio)
-- **Progress tracker** shows which question you're on
-- **Audio recorder** for easy voice input
+🧠 What Makes This System Powerful
 
-## 📊 Scoring System
+Adaptive questioning driven by your answers
 
-Each answer receives:
-- Individual score (0-10)
-- Detailed written feedback
-- Suggestions for improvement
+Human-like interaction
 
-Final results include:
-- Overall interview score
-- Question-by-question breakdown
-- Complete conversation history
-- Personalized recommendations
+Premium UI with smooth chat experience
 
-## 🚀 How to run in local environment.
-1.  Clone the repository
-2. Create a virtual environment
-3. Install dependencies inside the virtual environment.
-4. Add environment variables (.env.example) like API keys
-5. Run the application.
+Comprehensive evaluation unlike traditional MCQs
 
+💻 Technical Requirements
 
-## 🔄 Multiple Interviews
+Chrome browser
 
-- Take multiple practice interviews
-- Try different job descriptions
-- Track your improvement over time
-- Perfect your interview skills
+Microphone access
 
-## 💡 Tips for Best Results
+Resume (PDF)
 
-- Speak clearly when recording answers
-- Provide detailed, specific responses
-- Take your time - there's no rush
-- Treat it like a real interview
-- Review feedback to improve
+Job description text
 
----
+LLM API key (LiteLLM supported)
 
-*Ready to ace your next interview? Upload your resume and get started!*
+Speechmatics API key
+
+🏁 Run Locally
+
+Clone, install, add environment variables, and run — that’s it.
+
+🔁 Practice Anytime
+
+Take unlimited mock interviews. Experiment with various job descriptions. Track your growth and become interview-ready.
+
+🌟 Version 3 — Highly Attractive Marketing Style
+
+🔥 Your Personal AI Interviewer — Practice. Improve. Get Hired.
+
+Imagine walking into your next interview with confidence.
+This system makes it possible.
+
+⚡ Super Easy Setup
+
+📄 Upload your Resume
+📌 Paste the Job Description
+🎚️ Choose Number of Questions
+🎙️ Choose Interviewer Voice
+🚀 Hit Submit and you're ready!
+
+🎤 AI Interview That Feels Real
+
+The AI greets you professionally
+
+Reads out each question
+
+You record your answer — right in the browser
+
+Advanced AI listens, transcribes, and adapts the next question based on YOU
+
+Feels like a real, natural conversation
+
+🧩 Smart Feedback That Helps You Grow
+
+After the interview:
+
+Every answer gets a score (0–10)
+
+Clear strengths and mistakes highlighted
+
+What to improve next time
+
+Total interview score
+
+Downloadable transcript + evaluation
+All in one place.
+
+🎨 Beautiful Chat Interface
+
+AI on the left
+
+You on the right
+
+Progress indicator
+
+Voice recording controls
+
+Clean and modern UI
+
+🛠️ What You Need
+
+🌐 Internet
+🎤 Microphone
+📄 Resume (PDF)
+📝 Job description
+🔑 LLM API Key
+🔑 Speechmatics API Key
+
+🏗️ Run on Your PC
+
+Clone → Install → Add API Keys → Run
+Super straightforward.
+
+🔄 Practice Until Perfect
+
+Take as many interviews as you want.
+Try different job roles.
+Watch your score — and confidence — grow.
